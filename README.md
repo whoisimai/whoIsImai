@@ -25,7 +25,7 @@ The approach is simple: **think, build, test, evolve.**
 | Product | What it's for | Status |
 | --- | --- | --- |
 | **[Onstreak](https://onstreak.tlhlabs.co.za/)** | Fitness tracking and analytics to help people work towards their health and wellness goals. | Live |
-| **Reach** | An AI-powered content creation system to help creators plan, create, and grow consistently. | In development |
+| **bopa** | An AI-powered content creation system to help creators plan, create, and grow consistently. | In development |
 | **Restly** | A room-rental platform focused on connecting tenants and landlords. | Upcoming |
 
 Alongside our own products, TLH Labs offers **websites and web apps, mobile apps, AI solutions, and automation** for businesses.
