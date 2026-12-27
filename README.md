@@ -4,13 +4,13 @@
 
 ### Software engineer. Founder of TLH Labs. Building products and the systems behind them.
 
-[Portfolio](https://tlhogimatlhabe.co.za/) · [TLH Labs](https://www.tlhlabs.co.za/) · [LinkedIn](https://www.linkedin.com/in/am-tlhogi) · [Writing](https://medium.com/@whoisimai)
+[Portfolio](https://tlhogimatlhabe.co.za/) · [TLH Labs](https://www.tlhlabs.co.za/) · [LinkedIn](https://www.linkedin.com/in/am-tlhogi) · [Writing](https://medium.com/@tlhogimatlhabe)
 
 </div>
 
 ## Hey, I'm Tlhogi
 
-I'm a software engineer from South Africa and the founder of **[TLH Labs](https://www.tlhlabs.co.za/)**. I build products, backend systems, and developer tools, with a particular interest in AI and cloud technologies.
+I'm a developer from SA and the founder of **[TLH Labs](https://www.tlhlabs.co.za/)**. i build products, backend systems, and developer tools, with a particular interest in AI and cloud technologies.
 
 My work ranges from Onstreak, a fitness tracking app, to a caching proxy and experiments connecting AI tools with Unity. I enjoy both sides of that work: shaping what someone uses and figuring out how the system behind it should behave.
 
@@ -25,8 +25,7 @@ The approach is simple: **think, build, test, evolve.**
 | Product | What it's for | Status |
 | --- | --- | --- |
 | **[Onstreak](https://onstreak.tlhlabs.co.za/)** | Fitness tracking and analytics to help people work towards their health and wellness goals. | Live |
-| **bopa** | An AI-powered content creation system to help creators plan, create, and grow consistently. | In development |
-| **Restly** | A room-rental platform focused on connecting tenants and landlords. | Upcoming |
+| **crate** | An AI-powered content creation system to help creators plan, create, and grow consistently. | In development |
 
 Alongside our own products, TLH Labs offers **websites and web apps, mobile apps, AI solutions, and automation** for businesses.
 
